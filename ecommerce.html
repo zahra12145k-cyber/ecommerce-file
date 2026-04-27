@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .main{
+            height: 100vh;
+            width: 100%;
+            /* border: 1px solid black; */
+            background-color: #F1EFFF;
+            display: flex;
+           
+            
+        }
+        .main .family{
+            height: 100%;
+            width: 250px;
+            /* border: 1px solid black; */
+            position: relative;
+            left: 200px;
+        }
+        .main .family .box{
+            height: 50px;
+            width: 173px;
+            /* border: 1px solid black; */
+            background-color: #0057FF;
+            border-radius: 10px;
+            margin-top: 150px;
+            
+  -webkit-box-shadow: 0px 10px 13px -7px #000000, 5px 5px 5px 5px rgba(0,87,255,0); 
+box-shadow: 0px 10px 13px -7px #000000, 5px 5px 5px 5px rgba(0,87,255,0);
+        }
+        .main .family .box span{
+            color: white;
+            font-size: 30px;
+            font-family: sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            line-height: 50px;
+            margin-left: 10px;
+            display: flex;
+        }
+        .main .family .box p{
+            color: white;
+            font-size: 18px;
+            line-height: 55px;
+            margin-left: 10px;
+
+        }
+        .main .family .string{
+            height: 100px;
+            width: 280px;
+            /* border: 1px solid; */
+            /* margin-left: 200px; */
+            margin-top: 100px;
+        }
+        .main .family .string span{
+            font-size:45px;
+              font-family: sans-serif;
+            font-weight: 100;
+            font-style: normal;
+        }
+        .main .family  .button{
+            height: 80px;
+            width: 250px;
+            /* border: 1px solid black; */
+            margin-top: 100px;
+            
+            display: flex;
+            gap: 60px;
+        }
+        .main .family .button .figma{
+            height: 35px;
+            width: 95px;
+            /* border: 1px solid black; */
+            background-color: white;
+            border-radius:6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .main .family .button .figma:hover{
+           
+            box-shadow: inset -1px 3px 8px 5px white, 2px 5px 16px 0px rgba(128, 128, 128, 0.502), 5px 5px 5px 5px rgba(0,87,255,0);
+        }
+        .main .family .button .figma img{
+            height: 20px;
+            width: 20px;
+        }
+        .main .mainbox{
+            height: 100%;
+            width: 69%;
+            /* border: 1px solid black; */
+            position: relative;
+            left: 220px;
+            display: flex;
+           overflow: hidden;
+        }
+        .main .mainbox .zain{
+            height: 100%;
+            width: 25%;
+            /* border: 1px solid black; */
+            transform: rotate(-30deg);
+            position: relative;
+            left: 150px;
+            top: 180px;
+            
+            
+            
+        }
+         .main .mainbox .zain img{
+            height: 100%;
+            width: 100%;
+            border-radius: 15px;
+             box-shadow: inset -1px 3px 8px 5px white, 2px 5px 16px 0px rgba(128, 128, 128, 0.502), 5px 5px 5px 5px rgba(0,87,255,0);
+         }
+         .main .mainbox .zara{
+              height: 100%;
+            width: 25%;
+            /* border: 1px solid black; */
+            transform: rotate(-30deg);
+            margin-left: 125px;
+            
+         }
+         .main .mainbox .zara .one{
+            height: 60%;
+            width: 100%;
+            /* border:1px solid black; */
+            margin-top: 20px;
+         }
+          .main .mainbox .zara .one img{
+            height: 100%;
+            width: 100%;
+            border-radius: 20px;
+             box-shadow: inset -1px 3px 8px 5px white, 2px 5px 16px 0px rgba(128, 128, 128, 0.502), 5px 5px 5px 5px rgba(0,87,255,0);
+         }
+          .main .mainbox .sara{
+              height: 100%;
+            width: 25%;
+            /* border: 1px solid black; */
+            transform: rotate(-30deg);
+            margin-left: 30px;
+            position: relative;
+            top: -80px;
+         }
+         .main .mainbox .sara .two{
+            height: 40%;
+            width: 100%;
+            /* border:1px solid black; */
+            margin-top: 20px;
+            
+         }
+         .main .mainbox .sara .two img{
+            height: 100%;
+            width: 100%;
+            border-radius: 20px;
+             box-shadow: inset -1px 3px 8px 5px white, 2px 5px 16px 0px rgba(128, 128, 128, 0.502), 5px 5px 5px 5px rgba(0,87,255,0);
+         }
+
+
+
+        
+
+
+       
+        
+        
+        
+         
+       
+
+       
+         
+
+
+
+
+
+    
+        
+        
+
+        
+        
+       
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="family">
+        <div class="box">
+            <span>Be<p>FREE UI KIT</p></span>
+        </div>
+        <div class="string">
+            <span>Ecommerce <br/>
+                UI KIT</span>
+        </div>
+        <div class="button">
+           <div class="figma">
+            <img src="./Figma.png"/>
+            <p>Figma</p>
+           </div>
+           <div class="figma">
+            <img src="./Sketch.png"/>
+            <p>Sketch</p>
+           </div>
+        </div>
+        </div>
+         <div class="mainbox">
+            <div class="zain">
+                <img src="home.png"/>
+            </div>
+            <div class="zara">
+                <div class="one">
+                  <img src="./grid default.png"/>
+                </div>
+                <div class="one">
+                    <img src="./product details.png"/>
+                </div>
+            </div>
+            <div class="sara">
+                <div class="two">
+                    <img src="./Order completed.png"/>
+                </div>
+                <div class="two">
+                    <img src="./shopping cart.png"/>
+                </div>
+                <div class="two">
+                    <img src="./shopping cart.png"/>
+                </div>
+
+            </div>
+            
+            </div>
+          
+            
+         
+           
+
+            
+           
+
+           
+           
+           
+        
+           
+
+        </div>
+    </div>
+    </div>
+   
+    
+    
+</body>
+</html>
